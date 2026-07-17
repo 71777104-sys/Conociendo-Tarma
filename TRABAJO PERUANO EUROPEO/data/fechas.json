@@ -1,0 +1,84 @@
+[
+    {
+        "id": 1,
+        "lugar": 1,
+        "fecha": "26 de noviembre de 1897",
+        "evento": "Nacimiento de Manuel Arturo Odría Amoretti en Tarma."
+    },
+    {
+        "id": 2,
+        "lugar": 1,
+        "fecha": "27 de octubre de 1948",
+        "evento": "Manuel A. Odría asumió el poder tras un golpe de Estado."
+    },
+    {
+        "id": 3,
+        "lugar": 1,
+        "fecha": "28 de julio de 1950",
+        "evento": "Inicio de su periodo constitucional como Presidente del Perú."
+    },
+    {
+        "id": 4,
+        "lugar": 1,
+        "fecha": "28 de julio de 1956",
+        "evento": "Finalizó su gobierno presidencial."
+    },
+
+    {
+        "id": 5,
+        "lugar": 2,
+        "fecha": "Siglo XIX",
+        "evento": "El cultivo del durazno se consolidó como una de las actividades agrícolas tradicionales de Tarma."
+    },
+    {
+        "id": 6,
+        "lugar": 2,
+        "fecha": "Actualidad",
+        "evento": "Los duraznos forman parte de la identidad agrícola y paisajística de la ciudad."
+    },
+
+    {
+        "id": 7,
+        "lugar": 3,
+        "fecha": "7 de junio de 1880",
+        "evento": "Batalla de Arica durante la Guerra del Pacífico."
+    },
+    {
+        "id": 8,
+        "lugar": 3,
+        "fecha": "7 de junio",
+        "evento": "Cada año el Perú conmemora el Día de la Bandera en homenaje a los héroes de Arica."
+    },
+
+    {
+        "id": 9,
+        "lugar": 4,
+        "fecha": "1867",
+        "evento": "Nacimiento de Adolfo Vienrich de la Canal."
+    },
+    {
+        "id": 10,
+        "lugar": 4,
+        "fecha": "1905",
+        "evento": "Publicación de la obra 'Azucenas Quechuas'."
+    },
+    {
+        "id": 11,
+        "lugar": 4,
+        "fecha": "1906",
+        "evento": "Publicación de 'Fábulas Quechuas'."
+    },
+
+    {
+        "id": 12,
+        "lugar": 5,
+        "fecha": "18 de enero de 1535",
+        "evento": "Fundación de Lima como Ciudad de los Reyes."
+    },
+    {
+        "id": 13,
+        "lugar": 5,
+        "fecha": "1821",
+        "evento": "Lima fue escenario de la proclamación de la Independencia del Perú."
+    }
+]

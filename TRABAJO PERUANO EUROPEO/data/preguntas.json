@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "lugar": 1,
+        "pregunta": "¿Quién fue Manuel Arturo Odría Amoretti?",
+        "opciones": [
+            "Un militar y presidente del Perú nacido en Tarma",
+            "Un escritor que recopiló literatura quechua",
+            "Un héroe de la Batalla de Arica",
+            "El fundador de la ciudad de Tarma"
+        ],
+        "correcta": 0
+    },
+    {
+        "id": 2,
+        "lugar": 2,
+        "pregunta": "¿Qué representa el nombre 'Jr. Los Duraznos'?",
+        "opciones": [
+            "La industria minera de Tarma",
+            "La tradición agrícola y la riqueza natural de Tarma",
+            "La independencia del Perú",
+            "Un personaje histórico"
+        ],
+        "correcta": 1
+    },
+    {
+        "id": 3,
+        "lugar": 3,
+        "pregunta": "¿Qué acontecimiento histórico recuerda el Jr. Arica?",
+        "opciones": [
+            "La fundación de Lima",
+            "La Batalla de Ayacucho",
+            "La Batalla de Arica durante la Guerra del Pacífico",
+            "La creación del departamento de Junín"
+        ],
+        "correcta": 2
+    },
+    {
+        "id": 4,
+        "lugar": 4,
+        "pregunta": "¿Por qué es recordado Adolfo Vienrich?",
+        "opciones": [
+            "Por ser presidente del Perú",
+            "Por impulsar la agricultura en Tarma",
+            "Por recopilar y difundir la literatura oral en quechua",
+            "Por participar en la Batalla de Arica"
+        ],
+        "correcta": 2
+    },
+    {
+        "id": 5,
+        "lugar": 5,
+        "pregunta": "¿Qué representa el Jr. Lima?",
+        "opciones": [
+            "La capital del Perú",
+            "Una antigua cultura preinca",
+            "Una provincia de Junín",
+            "Un héroe nacional"
+        ],
+        "correcta": 0
+    }
+]
